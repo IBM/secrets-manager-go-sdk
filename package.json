@@ -14,6 +14,6 @@
     "postcss-selector-parser": "7.1.6",
     "@fastify/busboy": "3.2.2",
     "minimatch": "11.0.8",
-    "cross-spawn": "7.1.1"
+    "cross-spawn": "7.1.2"
   }
 }
