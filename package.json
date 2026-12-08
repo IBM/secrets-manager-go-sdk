@@ -4,9 +4,16 @@
     "@semantic-release/git": "^11.0.0",
     "@semantic-release/github": "^12.0.8",
     "@semantic-release/release-notes-generator": "^14.1.1",
-    "undici": "^8.0.0"
+    "undici": "^8.14.1"
   },
   "overrides": {
-    "glob": "14.0.8"
+    "glob": "14.0.8",
+    "tar": "8.0.2",
+    "ip-address": "10.7.1",
+    "brace-expansion": "5.0.12",
+    "postcss-selector-parser": "7.1.6",
+    "@fastify/busboy": "3.2.2",
+    "minimatch": "11.0.8",
+    "cross-spawn": "7.1.1"
   }
 }
