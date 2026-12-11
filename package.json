@@ -7,7 +7,7 @@
     "undici": "^8.14.1"
   },
   "overrides": {
-    "glob": "14.0.8",
+    "glob": "15.0.3",
     "tar": "8.1.6",
     "ip-address": "10.7.7",
     "brace-expansion": "5.1.4",
