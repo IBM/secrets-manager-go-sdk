@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	github.com/IBM/go-sdk-core/v5 v5.25.4
-	github.com/go-openapi/strfmt v0.28.0
+	github.com/go-openapi/strfmt v0.28.1
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.45.1
 	github.com/stretchr/testify v1.12.1
