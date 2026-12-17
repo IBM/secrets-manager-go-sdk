@@ -3,7 +3,7 @@ module github.com/IBM/secrets-manager-go-sdk/v2
 go 1.26.7
 
 require (
-	github.com/IBM/go-sdk-core/v5 v5.25.4
+	github.com/IBM/go-sdk-core/v5 v5.25.5
 	github.com/go-openapi/strfmt v0.28.1
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.45.1
