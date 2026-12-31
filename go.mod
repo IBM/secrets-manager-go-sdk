@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	github.com/IBM/go-sdk-core/v5 v5.25.5
-	github.com/go-openapi/strfmt v0.29.0
+	github.com/go-openapi/strfmt v0.30.0
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.47.3
 	github.com/stretchr/testify v1.12.1
@@ -13,7 +13,7 @@ require (
 require (
 	github.com/fsnotify/fsnotify v1.8.0 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.16 // indirect
-	github.com/go-openapi/errors v0.22.9 // indirect
+	github.com/go-openapi/errors v0.23.0 // indirect
 	github.com/go-playground/locales v0.14.2 // indirect
 	github.com/go-playground/universal-translator v0.18.2 // indirect
 	github.com/go-playground/validator/v10 v10.30.5 // indirect
